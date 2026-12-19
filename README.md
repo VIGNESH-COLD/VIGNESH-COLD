@@ -23,5 +23,5 @@ I'm a Computer Science student who enjoys coding and exploring new technologies.
 ![Contribution snake](https://raw.githubusercontent.com/VIGNESH-COLD/VIGNESH-COLD/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only)
 ![Contribution snake](https://raw.githubusercontent.com/VIGNESH-COLD/VIGNESH-COLD/output/github-contribution-grid-snake.svg#gh-light-mode-only)
 
-<img src="Cozy%20GitHub%20Coding%20Workspace.png" width="260" alt="Vignesh coding at a laptop" />
+
 
