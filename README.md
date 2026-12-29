@@ -1,4 +1,4 @@
-# Vignesh T
+
 ![Vignesh T](https://capsule-render.vercel.app/api?type=rounded&color=0:0d1117,100:2563eb&height=180&text=Vignesh%20T&fontSize=54&fontColor=ffffff)
 
 ### Computer Science Student · Full-Stack & AI Builder
