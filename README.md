@@ -1,5 +1,4 @@
-
-![Vignesh T](https://capsule-render.vercel.app/api?type=rounded&color=0:0d1117,100:2563eb&height=180&text=Vignesh%20T&fontSize=54&fontColor=ffffff)
+![Vignesh T](https://capsule-render.vercel.app/api?type=rounded&color=0:f59e0b,100:fde047&height=180&text=Vignesh%20T&fontSize=54&fontColor=000000)
 
 ### Computer Science Student · Full-Stack & AI Builder
 
@@ -22,6 +21,3 @@ I'm a Computer Science student who enjoys coding and exploring new technologies.
 ## Contribution trail
 ![Contribution snake](https://raw.githubusercontent.com/VIGNESH-COLD/VIGNESH-COLD/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only)
 ![Contribution snake](https://raw.githubusercontent.com/VIGNESH-COLD/VIGNESH-COLD/output/github-contribution-grid-snake.svg#gh-light-mode-only)
-
-
-
